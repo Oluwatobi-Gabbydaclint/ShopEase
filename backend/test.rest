@@ -1,0 +1,115 @@
+### LOGIN to account
+POST http://localhost:5000/login
+Content-Type: application/json
+
+{
+    "email":"lethimlive383@gmail.com",
+    "password":"pass1234"
+}
+
+
+###SignUp an account.
+POST http://localhost:5000/signup
+Content-Type: application/json
+
+{
+    "email":"lethimlive383@gmail.com",
+    "password":"pass1234",
+    "full_name":"Test Account"
+}
+
+
+### Forgot-Password - Step 1
+POST http://localhost:5000/forgot-password
+Content-Type: application/json
+
+{
+    "email":"lethimlive383@gmail.com"
+}
+
+
+### forgot password - step 2.
+POST http://localhost:5000/reset-password/3918de6726fa5cac48ff2098fbd71e9955f6d30df11ed2f183624437af6cc415
+Content-Type: application/json
+
+{
+    "password":"ASuperStrongPass"
+}
+
+### Get profile information
+GET http://localhost:5000/profile
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMTkwZjZmYTFjYzRjN2NhNDkwYTdlZiIsImlhdCI6MTc5NjgwNDQ2NiwiZXhwIjoxNzk3MDYzNjY2fQ.O12RceAZLC7Be_Nbw-P2T9ytGnJQsbvo6Kk3HPetOvM
+
+
+###GET all product
+GET http://localhost:5000/product
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMTkwZjZmYTFjYzRjN2NhNDkwYTdlZiIsImlhdCI6MTc5NjgwNDQ2NiwiZXhwIjoxNzk3MDYzNjY2fQ.O12RceAZLC7Be_Nbw-P2T9ytGnJQsbvo6Kk3HPetOvM
+
+
+###Test profile
+POST http://localhost:5000/profile
+
+
+
+
+
+
+
+###AdminSignup
+POST http://localhost:5000/admin/signup
+Content-Type: application/json
+
+{
+    "email":"lethimlive383@gmail.com",
+    "password":"pass1234",
+    "full_name":"Test Admin Account"
+}
+
+
+
+
+
+
+### AdminLogin
+POST http://localhost:5000/admin/login
+Content-Type: application/json
+
+{
+    "email":"lethimlive383@gmail.com",
+    "password":"pass1234"
+}
+
+
+### Admin Add Product
+
+POST http://localhost:5000/admin/add-product
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMTkyMjk0N2E0YmVkZGYxMDhhZmZmZSIsImlhdCI6MTc5NjgxMDk1NSwiZXhwIjoxNzk3MDcwMTU1fQ.ayILhyDfMV3ZD457KC2AxBtukod_W_kPBas_VqKiFjo
+
+{
+    "product_name":"Headset",
+   "product_price":"5000",
+   "product_description":"A supersonic headset."
+}
+
+
+
+
+
+
+
+###Get a single product details
+GET http://localhost:5000/product/
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMTkwZjZmYTFjYzRjN2NhNDkwYTdlZiIsImlhdCI6MTc5NjgwNDQ2NiwiZXhwIjoxNzk3MDYzNjY2fQ.O12RceAZLC7Be_Nbw-P2T9ytGnJQsbvo6Kk3HPetOvM
+
+
+
+
+
+
+
+
+
+
+###
+GET http://localhost:5000/homepage
