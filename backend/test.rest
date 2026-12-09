@@ -3,7 +3,7 @@ POST http://localhost:5000/login
 Content-Type: application/json
 
 {
-    "email":"lethimlive383@gmail.com",
+    "email":"demouser@gmail.com",
     "password":"pass1234"
 }
 
@@ -13,7 +13,7 @@ POST http://localhost:5000/signup
 Content-Type: application/json
 
 {
-    "email":"lethimlive383@gmail.com",
+    "email":"demouser@gmail.com",
     "password":"pass1234",
     "full_name":"Test Account"
 }
@@ -43,7 +43,7 @@ Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMTkwZjZmYTFjYzRj
 
 ###GET all product
 GET http://localhost:5000/product
-Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMTkwZjZmYTFjYzRjN2NhNDkwYTdlZiIsImlhdCI6MTc5NjgwNDQ2NiwiZXhwIjoxNzk3MDYzNjY2fQ.O12RceAZLC7Be_Nbw-P2T9ytGnJQsbvo6Kk3HPetOvM
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMTkzMTM1MzZmOTRmNzIyMjA5ODkzMSIsImlhdCI6MTc5NjgxMzIwMCwiZXhwIjoxNzk3MDcyNDAwfQ.MrMo_Lur2TOys9M8B6bHSyPwJHWDiecGwnNpEIgrB2g
 
 
 ###Test profile
@@ -60,7 +60,7 @@ POST http://localhost:5000/admin/signup
 Content-Type: application/json
 
 {
-    "email":"lethimlive383@gmail.com",
+    "email":"lethimlive393@gmail.com",
     "password":"pass1234",
     "full_name":"Test Admin Account"
 }
@@ -75,7 +75,7 @@ POST http://localhost:5000/admin/login
 Content-Type: application/json
 
 {
-    "email":"lethimlive383@gmail.com",
+    "email":"lethimlive393@gmail.com",
     "password":"pass1234"
 }
 
@@ -84,12 +84,12 @@ Content-Type: application/json
 
 POST http://localhost:5000/admin/add-product
 Content-Type: application/json
-Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMTkyMjk0N2E0YmVkZGYxMDhhZmZmZSIsImlhdCI6MTc5NjgxMDk1NSwiZXhwIjoxNzk3MDcwMTU1fQ.ayILhyDfMV3ZD457KC2AxBtukod_W_kPBas_VqKiFjo
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMTkzMTM1MzZmOTRmNzIyMjA5ODkzMSIsImlhdCI6MTc5NjgxMzIwMCwiZXhwIjoxNzk3MDcyNDAwfQ.MrMo_Lur2TOys9M8B6bHSyPwJHWDiecGwnNpEIgrB2g
 
 {
-    "product_name":"Headset",
-   "product_price":"5000",
-   "product_description":"A supersonic headset."
+    "product_name":"Iphone 17",
+   "product_price":"5000000",
+   "product_description":"Color Red"
 }
 
 

@@ -1,5 +1,4 @@
 import express from "express";
-import router from "./routes/authRoutes.js";
 import auth from "./routes/authRoutes.js"
 import profile from "./routes/profileRoutes.js"
 import product from "./routes/productRoutes.js"

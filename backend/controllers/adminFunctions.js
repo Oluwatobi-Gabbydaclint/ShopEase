@@ -1,4 +1,3 @@
-import express from "express"
 import Product from "../models/productModels.js"
 import Admin_User from "../models/adminModels.js"
 

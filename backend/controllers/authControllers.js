@@ -57,7 +57,7 @@ export async function  forgotPassword(req, res) {
 
         //Generate a secure random token
         const resetToken = crypto.randomBytes(32).toString("hex") //crypto
-
+        console.log(resetToken)
         //Hash the token, then store it..
         const hashedToken = crypto.createHash("sha256").update(resetToken).digest("hex") //crypto
         

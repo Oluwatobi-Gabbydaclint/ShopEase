@@ -7,7 +7,8 @@ const productSchema = new mongoose.Schema({
         trim: true
     },
     product_image: {
-        type: String
+        type: String,
+        default: ""
     },
     currency: {
         type: String,
