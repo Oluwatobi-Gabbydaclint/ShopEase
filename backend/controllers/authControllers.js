@@ -10,7 +10,7 @@ export async function userSignup(req, res) {
 
     try{
     const checkEmail = await User.findOne({email: email}).exec()
-    if (checkEmail)  {return res.status(400).json({message: "This user alredy exis. Go and Login"})}
+    if (checkEmail)  {return res.status(400).json({message: "This user alredy exist. Go and Login"})}
      
     const hashedPassword = bcrypt.hashSync(password, 10)
     console.log(hashedPassword)

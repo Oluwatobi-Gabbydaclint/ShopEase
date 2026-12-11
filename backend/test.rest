@@ -1,26 +1,26 @@
 ### LOGIN to account
-POST http://localhost:5000/login
+POST http://localhost:5000/shopease/login
 Content-Type: application/json
 
 {
-    "email":"demouser@gmail.com",
+    "email":"lethimlive383@gmail.com",
     "password":"pass1234"
 }
 
 
 ###SignUp an account.
-POST http://localhost:5000/signup
+POST http://localhost:5000/shopease/signup
 Content-Type: application/json
 
 {
-    "email":"demouser@gmail.com",
+    "email":"lethimlive383@gmail.com",
     "password":"pass1234",
     "full_name":"Test Account"
 }
 
 
 ### Forgot-Password - Step 1
-POST http://localhost:5000/forgot-password
+POST http://localhost:5000/shopease/forgot-password
 Content-Type: application/json
 
 {
@@ -29,7 +29,7 @@ Content-Type: application/json
 
 
 ### forgot password - step 2.
-POST http://localhost:5000/reset-password/3918de6726fa5cac48ff2098fbd71e9955f6d30df11ed2f183624437af6cc415
+POST http://localhost:5000/shopease/reset-password/faf2e10be85be8af359ecbfa3d79e3711da4ba337ff1c959e933d52c87568763
 Content-Type: application/json
 
 {
@@ -37,14 +37,13 @@ Content-Type: application/json
 }
 
 ### Get profile information
-GET http://localhost:5000/profile
-Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMTkwZjZmYTFjYzRjN2NhNDkwYTdlZiIsImlhdCI6MTc5NjgwNDQ2NiwiZXhwIjoxNzk3MDYzNjY2fQ.O12RceAZLC7Be_Nbw-P2T9ytGnJQsbvo6Kk3HPetOvM
+GET http://localhost:5000/shopease/profile
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMWFlMTE1N2YwNDgzZDY3OWQ3OWM4NyIsImlhdCI6MTc5NjkyMzY3NSwiZXhwIjoxNzk3MTgyODc1fQ.cPbLuGLP9Gw0mElnzfN0ATLCRTh2lhxXYjmMUZ9umBI
 
 
 ###GET all product
-GET http://localhost:5000/product
+GET http://localhost:5000/shopease/product
 Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMTkzMTM1MzZmOTRmNzIyMjA5ODkzMSIsImlhdCI6MTc5NjgxMzIwMCwiZXhwIjoxNzk3MDcyNDAwfQ.MrMo_Lur2TOys9M8B6bHSyPwJHWDiecGwnNpEIgrB2g
-
 
 ###Test profile
 POST http://localhost:5000/profile
@@ -53,14 +52,18 @@ POST http://localhost:5000/profile
 
 
 
+/// Edit a product detail
+///Delete a product
+
+
 
 
 ###AdminSignup
-POST http://localhost:5000/admin/signup
+POST http://localhost:5000/shopease/admin/signup
 Content-Type: application/json
 
 {
-    "email":"lethimlive393@gmail.com",
+    "email":"lethimlive3993@gmail.com",
     "password":"pass1234",
     "full_name":"Test Admin Account"
 }
@@ -71,23 +74,24 @@ Content-Type: application/json
 
 
 ### AdminLogin
-POST http://localhost:5000/admin/login
+POST http://localhost:5000/shopease/admin/login
 Content-Type: application/json
 
 {
-    "email":"lethimlive393@gmail.com",
+    "email":"lethimlive3993@gmail.com",
     "password":"pass1234"
 }
 
 
 ### Admin Add Product
 
-POST http://localhost:5000/admin/add-product
+POST http://localhost:5000/shopease/admin/add-product
 Content-Type: application/json
-Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMTkzMTM1MzZmOTRmNzIyMjA5ODkzMSIsImlhdCI6MTc5NjgxMzIwMCwiZXhwIjoxNzk3MDcyNDAwfQ.MrMo_Lur2TOys9M8B6bHSyPwJHWDiecGwnNpEIgrB2g
+Authorization: 
 
 {
-    "product_name":"Iphone 17",
+    "product_name":"Iphone XR",
+    "product_image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTctmsiOnYOVe4jSIqxDbkg4ABj5TmLzRneBFup1wu5Cw&s=10",
    "product_price":"5000000",
    "product_description":"Color Red"
 }
@@ -99,9 +103,8 @@ Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMTkzMTM1MzZmOTRm
 
 
 ###Get a single product details
-GET http://localhost:5000/product/
-Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMTkwZjZmYTFjYzRjN2NhNDkwYTdlZiIsImlhdCI6MTc5NjgwNDQ2NiwiZXhwIjoxNzk3MDYzNjY2fQ.O12RceAZLC7Be_Nbw-P2T9ytGnJQsbvo6Kk3HPetOvM
-
+GET http://localhost:5000/shopease/product/
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMTljMmYwNDdhODNhZDBlNzBkNTQ5NSIsImlhdCI6MTc5Njg1MDQzMiwiZXhwIjoxNzk3MTA5NjMyfQ.8dZ9TeOG3uuXUPYx8mg3UYZ-jp1Ff3OQ1ZjEmRmTZYE
 
 
 
